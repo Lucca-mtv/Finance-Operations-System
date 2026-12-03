@@ -1,0 +1,56 @@
+# Dependências
+node_modules/
+.pnp
+.pnp.js
+jspm_packages/
+
+# Variáveis de ambiente / segredos
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Build / saída
+dist/
+build/
+out/
+.next/
+.nuxt/
+.cache/
+.parcel-cache/
+coverage/
+*.tsbuildinfo
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Python (caso o backEnd use)
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+*.egg-info/
+
+# Banco de dados local
+*.sqlite
+*.sqlite3
+*.db
+
+# Editores / IDE
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+
+# Sistema operacional
+Thumbs.db
+Desktop.ini
+.DS_Store
